@@ -32,10 +32,10 @@ The `Source_Data/` directory contains the CSV files used for figure plotting.
 
 Current mapping between folders and figures:
 
-- `Extended_Data_Fig1_biofuel_additive_oxidation/`: Extended Data Fig. 1
-- `Fig3_methane_blend_combustion/`: Fig. 3
-- `Fig4_propargyl_radical_self_reaction/`: Fig. 4
-- `Fig5_MHJ_coal_pyrolysis/`: Fig. 5
+- `source_data_methane-system/`: methane system
+- `source_data_biofuel_system/`: biofuel system
+- `source_data_propargyl_radical_system`: propargy radical system
+- `source_data_coal_system`: coal system
 
 ## Supplementary data files
 
