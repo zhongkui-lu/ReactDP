@@ -45,41 +45,23 @@ The full ReactDP training data set are not included in this repository.
 
 ## Data availability
 
-The full ReactDP training dataset and other large archived data have been deposited in Zenodo as a four part dataset deposit. The records are currently maintained as Zenodo draft records for peer review and will be made publicly available upon publication.
+The full ReactDP training dataset and other large archived data have been deposited in Zenodo as a two part dataset deposit. The records are currently maintained as Zenodo draft records for peer review and will be made publicly available upon publication.
 
 Reserved Zenodo DOIs and private preview links for peer review are listed below.
 
-Part 1 of 4:
-DOI: 10.5281/zenodo.20337013
+Part 1 of 2:
+DOI: 10.5281/zenodo.25789112
 
 Private preview link: 
 
-Part 2 of 4:
-DOI: 10.5281/zenodo.20353623     
+Part 2 of 2:
+DOI: 10.5281/zenodo.25789423    
 
 Private preview link: 
-
-Part 3 of 4:
-DOI: 10.5281/zenodo.20353625
-          
-Private preview link: 
-
-Part 4 of 4:
-DOI: 10.5281/zenodo.20353627        
+     
         
-Private preview link: 
 
-The complete archive is split across the four Zenodo records. To reconstruct the dataset, download all split files into the same directory and run:
-
-cat ReactDP_training_dataset_float64.tar.zst.part5G_* > ReactDP_training_dataset_float64.tar.zst
-
-The reconstructed archive can be verified using:
-
-sha256sum -c sha256_full.txt
-
-The integrity of individual split files can be checked using:
-
-sha256sum -c sha256_parts.txt
+The complete archive is split across the two Zenodo records. 
 
 
 ## License
